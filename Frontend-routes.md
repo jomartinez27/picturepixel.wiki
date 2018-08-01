@@ -1,3 +1,3 @@
 ## Frontend routes
 * Root
-*  App
+*   App
