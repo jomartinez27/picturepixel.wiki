@@ -1,3 +1,4 @@
+```javascript
 {
   entities: {
     photos: {
@@ -41,3 +42,4 @@
     }
   }
 }
+```
