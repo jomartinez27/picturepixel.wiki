@@ -28,6 +28,7 @@
         user_id: 1
       }
     },
+
     users: {
       1: {
         id: 1,
@@ -38,6 +39,21 @@
         id: 2,
         username: 'bob',
         email: 'bob@bob.io'
+      }
+    },
+
+    comments: {
+      1: {
+        id: 1,
+        user_id: 2,
+        photo_id: 1,
+        body: 'Cool beach weather!'
+      },
+      2: {
+        id: 2,
+        user_id: 1,
+        photo_id: 2,
+        body: 'Awesome snow'
       }
     }
   }
