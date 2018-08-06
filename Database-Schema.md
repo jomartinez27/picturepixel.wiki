@@ -10,9 +10,9 @@
 | created_at   | datetime      | not null|
 | updated_at   | datetime      | not null|
 
-* index at username, unique: true
-* index at session_token, unique: true
-* location can be left blank when a user creates an account
+* index at `username, unique: true`
+* index at `session_token, unique: true`
+* `location` can be left blank when a user creates an account
 
 ## Photos
 | Column name   |  Data type   |  details |
@@ -24,9 +24,9 @@
 | created_at   | datetime      | not null|
 | location      | integer      |
 | updated_at   | datetime      | not null|
-* photographer_id references Users
-* index on photographer_id
-* location of photo can be left blank
+* `photographer_id` references `Users`
+* index on `photographer_id`
+* `location` of photo can be left blank
 
 ## Likes
 | Column name   |  Data type   |  details |
@@ -36,10 +36,10 @@
 | photo_id      | integer      | not null, index, foreign key|
 | created_at   | datetime      | not null|
 | updated_at   | datetime      | not null|
-* user_id references Users
-* photo_id references Photos
-* index on [:photo_id, :user_id], unique: true
-* index on :user_id, unique: true
+* `user_id` references `Users`
+* `photo_id` references `Photos`
+* index on `[:photo_id, :user_id], unique: true`
+* index on `:user_id, unique: true`
 
 ## Comments
 | Column name   |  Data type   |  details |
@@ -50,10 +50,10 @@
 | body          | string       | not null|
 | created_at   | datetime      | not null|
 | updated_at   | datetime      | not null|
-* user_id references Users
-* photo_id references Photos
-* index on [:photo_id, :user_id], unique: true
-* index on :user_id, unique: true
+* `user_id` references `Users`
+* `photo_id` references `Photos`
+* index on `[:photo_id, :user_id], unique: true`
+* index on `:user_id, unique: true`
 
 ## Follow
 | Column name   |  Data type   |  details |
@@ -64,5 +64,5 @@
 | created_at   | datetime      | not null|
 | updated_at   | datetime      | not null|
 * An association table
-* follower_id references user
-* followee_id references the user that user followed
+* `follower_id` references `user`
+* `followee_id` references the `user` that user followed
