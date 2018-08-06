@@ -1,14 +1,25 @@
 ## Frontend routes
-1. `Root`
-2. `App`
-* NavBar
-* (main component)
-* Footer
+* `Root`
+  * `App`
+    * `NavBar`
+    * `Main Component`
+    * `Footer`
 
-### main component:
-* Splash
-* signing
-* signup
-* home/feed
-* /users/user_id
-* photos/photo_id
+### Main Component:
+* `/`
+  * `Splash`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `Signupform`
+* `/users/:userId`
+  * `UsersShow`
+  * `PhotosIndex`
+    * `PhotosIndexItem` 
+* `/users/:userId/edit`
+* `photos/:photoId`
+  * `PhotoShow`
+* `/photos/new`
+  * `PhotoForm`
+* `/photos/:photoId/edit`
+  * `PhotoForm`
