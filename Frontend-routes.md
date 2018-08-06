@@ -17,6 +17,7 @@
   * `PhotosIndex`
     * `PhotosIndexItem` 
 * `/users/:userId/edit`
+  * `UsersForm`
 * `photos/:photoId`
   * `PhotoShow`
 * `/photos/new`
