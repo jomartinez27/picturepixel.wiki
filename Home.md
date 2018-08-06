@@ -2,6 +2,6 @@ Welcome to the picturepixel wiki!
 
 + [MVP List](mvp-list)
 + [Schema](database-schema)
-+ [Routes](routes)
++ [Backend Routes](backend-routes)
 + [Sample State](sample-state)
 + [Component Hierarchy](component-hierarchy)
