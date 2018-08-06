@@ -3,7 +3,7 @@
 | ------------- |:------------:|:--------:|
 | `id`            | integer      | not null, primary-key|
 | `username`      | string       | not null, unique|
-| `email         | string       | not null, unique|
+| `email`         | string       | not null, unique|
 | `password_digest`| string      | not null|
 | `session_token`| string        | not null|
 | `location`      | integer      |
@@ -19,7 +19,7 @@
 | ------------- |:------------:|:--------:|
 | `id`            | integer      | not null, primary key|
 | `description`   | string       | not null|
-| `title         | string       | not null|
+| `title`         | string       | not null|
 | `photographer_id`| integer     | not null, index, foreign key|
 | `created_at`   | datetime      | not null|
 | `location`      | integer      |
@@ -61,7 +61,7 @@
 | `id`            | integer      | not null, primary key|
 | `follower_id`   | integer      | not null |
 | `followee_id`   | integer      | not null |
-| `created_at   | datetime      | not null|
+| `created_at`   | datetime      | not null|
 | `updated_at`   | datetime      | not null|
 * An association table
 * `follower_id` references `user`
