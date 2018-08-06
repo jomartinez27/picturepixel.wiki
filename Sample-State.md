@@ -55,6 +55,17 @@
         photo_id: 2,
         body: 'Awesome snow'
       }
+    },
+    ui: {
+      loading: true/false
+    },
+    errors: {
+      login: ["Invalid username and/or password"],
+      photos: ["Cannot upload empty photo"],
+      signup: ["Username and/or password cannot be blank", "Password needs to be at least 6 characters"]
+    },
+    session: {
+      currentUserId: 5
     }
   }
 }
